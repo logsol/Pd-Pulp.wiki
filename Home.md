@@ -3,9 +3,10 @@
 Pd Pulp patches have to be PureData Vanilla. Pd Pulp have to be PureData Vanilla, they should follow certain rules, to make them work as a plugin, and to be able to control them in a DAW. Beside of that they are just standard PureData patches.
 
 **There are 2 versions of Pd Pulp (VST):**
+
 1. "Pd Pulp" serves as instrument/generator source and can handle midi input
 2. "Pd Pulp FX" serves as effect plugin and needs an adc~ module in the Pd patch for audio input 
 
-Pd Pulp allows you to control up to 10 parameters of your patch. To get seen as parameter name in your host DAW (we test with Ableton Live, but should be the same on all VST host DAW) you have to initialize "inform" the DAW about the parameter names. This is done by sending the parameters name with a loadbang at the initial loading of the patch. For a simple effect app with only 2 parameters controlled via the host DAW, it should look like this:
+Pd Pulp allows you to control up to 10 parameters of your patch. To get seen as parameter name in your host DAW (we test with Ableton Live, but should be the same on all VST host DAW) you have to "inform" the DAW about the parameter names. This is done by sending the parameters name with a loadbang at the initial loading of the patch. To get updates from the DAW For a simple effect app with only 2 parameters controlled via the host DAW, it should look like this:
 
-![PD-Pulp-Wiki](https://cloud.githubusercontent.com/assets/1574482/12931216/e12998ec-cf7c-11e5-8994-dc4fbc016cdf.png)
+![PD-Pulp-Wiki](https://cloud.githubusercontent.com/assets/1574482/12931367/a7507d88-cf7d-11e5-8c66-68ae366ce378.png)
