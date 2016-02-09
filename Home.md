@@ -4,8 +4,8 @@ Pd Pulp patches have to be PureData Vanilla. Pd Pulp have to be PureData Vanilla
 
 **There are 2 versions of Pd Pulp (VST):**
 
-1. "Pd Pulp" serves as instrument/generator source and can handle midi input
-2. "Pd Pulp FX" serves as effect plugin and needs an adc~ module in the Pd patch for audio input 
+* "Pd Pulp" serves as instrument/generator source and can handle midi input
+* "Pd Pulp FX" serves as effect plugin and needs an adc~ module in the Pd patch for audio input 
 
 Pd Pulp allows you to control up to 10 parameters of your patch. There are 2 things you have to do, to make parameters working inside your DAW:
 * To get updates from your DAW, you have to create receive objects in your Pd patch
