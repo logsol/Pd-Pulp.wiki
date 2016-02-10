@@ -10,7 +10,7 @@ Pd Pulp patches have to be PureData Vanilla. They should follow certain rules, t
 Pd Pulp allows you to control up to 10 parameters of your patch. There are 2 rules you have to follow, to make parameters work inside your DAW:
 
 1. To get updates from your DAW, you have to create receive objects in your Pd patch
-2. To initially "inform" your DAW that these parameters exist, you have to send the parameter names to one of the 10 predefined pdpulp parameters (pdpulp_p1, pdpulp_p2, ... pdpulp_p10). This is done by sending the parameters name with a loadbang at the initial loading of the patch. 
+2. To initially "inform" your DAW that these receive parameters exist, you have to send the parameter names to one of the 10 predefined pdpulp parameters (pdpulp_p1, pdpulp_p2, ... pdpulp_p10). This is done by sending the parameters name with a loadbang at the initial loading of the patch. 
 
 For a simple effect app with only 2 parameters controlled via the host DAW, it should look like this:
 
