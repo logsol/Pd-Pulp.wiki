@@ -4,7 +4,7 @@
 Download the latest version Pd Pulp as a ZIP file from the [Releases Page](https://github.com/logsol/Pd-Pulp/releases).
 
 ### Pd Pulp vs. Pd Pulp FX
-Once you download and open Pd Pulp you can see that there are 2 versions of Pd Pulp (VST):
+Once you download and extract the ZIP file you can see that there are 2 versions of Pd Pulp:
 
 1. **_Pd Pulp_** (VSTi) serves as a synthesizer or sound generator source and can handle MIDI input
 2. **_Pd Pulp FX_** (VST) serves as an effect plugin for manipulating incoming audio
