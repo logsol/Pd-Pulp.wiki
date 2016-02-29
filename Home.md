@@ -49,5 +49,5 @@ A simple effect with only 2 parameters controlled via the DAW host, could look l
 
 # Sharing Pd Pulp patches
 
-To share your own patches with the Pd Pulp community, upload it to our official library at patchstorage.com: 
+To share your own patch with the Pd Pulp community, upload it to our official library at patchstorage.com: 
 > http://patchstorage.com/platform/pd-pulp/
