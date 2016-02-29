@@ -18,7 +18,7 @@ To grab some patches from the community to play around with check out the offici
 
 # Building a Pd Pulp patch
 
-Pd Pulp patches have to be PureData Vanilla. They should follow certain rules, to make them work as a plugin properly and to be able to control them in your DAW. Beside of that, they are just standard PureData patches. Pd Pulp currently uses Pd Vanilla at version 0.42.0.
+Pd Pulp patches have to be PureData Vanilla. They should follow certain rules, to make them work as a plugin properly and to be able to control them in your DAW. Beside of that, they are just standard PureData patches. It is also possible to use abstractions / sub patches. Pd Pulp currently uses Pd Vanilla at version 0.42.0.
 
 #### Audio Input / Output
 To route your generated audio to the current channel in your DAW host use the `[dac~]` object. In **_Pd Pulp FX_** you can use `[adc~]` to receive audio from the channel respectively.
