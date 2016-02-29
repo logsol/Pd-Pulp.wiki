@@ -37,7 +37,7 @@ Pd Pulp allows you to control up to 10 parameters of your patch. To get updates 
 
 ***
 #### Presetting Parameter Names
-Since Pd Pulp **v0.2.0** it is possible to pre set the knob names from pd. 
+Since Pd Pulp **v0.2.0** it is possible to pre set the knob names from Pd. 
 
 This is done by sending the receive parameter names at the initial loading of the patch with a `[loadbang]`. Send the parameter names to the 10 knobs by using `[send ...]` or `[s ...]` objects. The send destination starts with 'pdpulp_p' and then the number of the knob like `[s pdpulp_p1]`, `[s pdpulp_p2]`, ... `[s pdpulp_p10]`.
 
