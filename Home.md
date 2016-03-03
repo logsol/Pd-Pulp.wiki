@@ -1,3 +1,16 @@
+### Table of Contents
+* [Getting Started](#getting-started)
+ * [Download](#download)
+ * [Pd Pulp vs. Pd Pulp FX](#pd-pulp-vs-pd-pulp-fx)
+ * [Installation](#installation)
+ * [Pd Pulp Patch Library](#pd-pulp-patch-library)
+* [Building a Pd Pulp patch](#building-a-pd-pulp-patch)
+ * [Audio Input / Output](#audio-input--output)
+ * [Parameter Automation from Audio Host](#parameter-automation-from-audio-host)
+ * [Presetting Parameter Names](#presetting-parameter-names)
+* [Sharing Pd Pulp patches](#sharing-pd-pulp-patches)
+
+
 # Getting Started
 
 ### Download
